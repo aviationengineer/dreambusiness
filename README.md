@@ -7,8 +7,7 @@ estimate, unit economics, and its own Streamlit app.
 ## Projects
 
 ### 🏎️ FPV RC Racing — Mall Micro-Racing Attraction
-[`fpv-rc-racing/`](fpv-rc-racing/) · Live app: _Streamlit link to be added after deploy
-(suggested: https://dreambusiness-fpv-rc-racing.streamlit.app/)_
+[`fpv-rc-racing/`](fpv-rc-racing/) · Live app: https://dreambusiness-fpv-rc-racing.streamlit.app/
 
 From ["China's RC races reshape mall entertainment"](https://youtube.com/shorts/y95_IcpMv4c):
 15 m² miniature track in a mall, up to 8 racers in cockpits driving real mini cars by HD FPV

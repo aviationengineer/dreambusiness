@@ -1,7 +1,7 @@
 # FPV RC Racing — Mall Micro-Racing Attraction
 
 **Video reference:** https://youtube.com/shorts/y95_IcpMv4c — "China's RC races reshape mall entertainment #Business #RCCars #Entrepreneurship" (channel not confirmed from public metadata).
-**Live app:** _Streamlit link to be added after deploy (suggested: https://dreambusiness-fpv-rc-racing.streamlit.app/)_
+**Live app:** https://dreambusiness-fpv-rc-racing.streamlit.app/
 
 ## What the video actually shows (confirmed)
 
