@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Arial, sans-serif">
+<rect width="800" height="500" fill="#f4f7fb"/>
+<rect x="0" y="0" width="800" height="56" fill="#12263a"/>
+<text x="24" y="37" font-size="24" font-weight="bold" fill="#ffffff">Unit Economics at a Glance</text>
+<rect x="90" y="130" width="190" height="210" fill="#1d6fb8"/><text x="185" y="215" font-size="30" font-weight="bold" text-anchor="middle" fill="#fff">$12</text><text x="185" y="250" font-size="15" text-anchor="middle" fill="#fff">per racer / heat</text>
+<rect x="305" y="180" width="190" height="160" fill="#2a9d8f"/><text x="400" y="250" font-size="30" font-weight="bold" text-anchor="middle" fill="#fff">32/day</text><text x="400" y="285" font-size="15" text-anchor="middle" fill="#fff">racers = break-even</text>
+<rect x="520" y="105" width="190" height="235" fill="#e63946"/><text x="615" y="195" font-size="30" font-weight="bold" text-anchor="middle" fill="#fff">8</text><text x="615" y="230" font-size="15" text-anchor="middle" fill="#fff">seats per heat</text>
+<text x="400" y="420" font-size="16" text-anchor="middle" fill="#12263a">Illustrative Calgary model — see brief for assumptions. Not a guarantee.</text>
+</svg>

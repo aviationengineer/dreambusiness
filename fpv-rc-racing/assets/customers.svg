@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Arial, sans-serif">
+<rect width="800" height="500" fill="#f4f7fb"/>
+<rect x="0" y="0" width="800" height="56" fill="#12263a"/>
+<text x="24" y="37" font-size="24" font-weight="bold" fill="#ffffff">Who Pays to Race?</text>
+<circle cx="200" cy="210" r="62" fill="#ffd166"/><text x="200" y="205" font-size="17" font-weight="bold" text-anchor="middle" fill="#12263a">Families</text><text x="200" y="230" font-size="14" text-anchor="middle" fill="#445">kids + parents</text>
+<circle cx="400" cy="210" r="62" fill="#8ecae6"/><text x="400" y="205" font-size="17" font-weight="bold" text-anchor="middle" fill="#12263a">Teens</text><text x="400" y="230" font-size="14" text-anchor="middle" fill="#445">groups, birthdays</text>
+<circle cx="600" cy="210" r="62" fill="#f4a261"/><text x="600" y="205" font-size="17" font-weight="bold" text-anchor="middle" fill="#12263a">Events</text><text x="600" y="230" font-size="14" text-anchor="middle" fill="#445">corporate, parties</text>
+<text x="400" y="380" font-size="17" text-anchor="middle" fill="#12263a">Spectators stop, film, and become the next racers</text>
+</svg>
